@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montaż paneli podłogowych</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <img src="montaz_paneli.png" alt="firma usługowa">
+    </header>
+    
+    <menu>
+        <a href="index.html">Strona główna</a>
+        <a href="oferta.html">Oferta</a>
+        <a href="koszty.html">Kalkulator kosztów</a>
+    </menu>
+
+    <main>
+        <h1>Kalkulator kosztów montażu</h1>
+
+        <label>Szerokość pomieszczenia[m]: <input type="number" id="szerokosc" required></label>
+
+        <label>Długość pomieszczenia [m]: <input type="number" id="dlugosc" required></label>
+
+        <p>Typ panelu</p>
+
+        <label><input type="radio" name="typ_panelu" value="laminowane" id="laminowane">Panele laminowane</label><br>
+        <label><input type="radio" name="typ_panelu" value="winylowe" id="winylowe">Panele winylowe</label><br>
+        <label><input type="radio" name="typ_panelu" value="deska" id="deska">Deska podłogowa</label><br>
+
+        <button onclick="oblicz()">Oblicz</button>
+        <p id="wynik"></p>
+    </main>
+
+    <footer><h5>Autor strony: Błażej Gzyl</h5></footer>
+</body>
+</html>
